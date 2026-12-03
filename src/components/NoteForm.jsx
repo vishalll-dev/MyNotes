@@ -67,7 +67,15 @@ export default function NoteForm({ editing, onSave, onCancel, saving }) {
 
   return (
     <form className="form" onSubmit={submit}>
+
+      <span className="ontop">
+
       <h2>{editing ? "Note edit karo" : "Naya note"}</h2>
+        <button type="submit" className="btn primary" disabled={saving}>
+          {saving ? "Saving..." : editing ? "Update note" : "Save note"}
+        </button>
+      </span>
+
 
       <label>
         Heading <span className="req">*</span>
@@ -140,9 +148,7 @@ export default function NoteForm({ editing, onSave, onCancel, saving }) {
       {error && <p className="error">{error}</p>}
 
       <div className="form-actions">
-        <button type="submit" className="btn primary" disabled={saving}>
-          {saving ? "Saving..." : editing ? "Update note" : "Save note"}
-        </button>
+        
         {editing && (
           <button type="button" className="btn" onClick={onCancel}>
             Cancel

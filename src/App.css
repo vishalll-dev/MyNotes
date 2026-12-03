@@ -60,6 +60,7 @@ body {
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
   transition: border-color 0.2s ease, transform 0.2s ease;
 }
+
 .form:hover, .card:hover {
   border-color: #3f3f46;
 }
@@ -178,4 +179,10 @@ textarea { resize: vertical; }
 .setup pre {
   background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
   padding: 16px; overflow-x: auto; font-size: 0.85rem; color: #a1a1aa;
+}
+
+.ontop{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
 }
